@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HangMan</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="game-info">
+        <div class="game-name"><h1>HangMan</h1></div>
+        <div class="category">Word From: <span></span></div>
+      </div>
+      <hr />
+
+      <div class="values"></div>
+      <hr />
+
+      <div class="row">
+        <div class="hangman-draw">
+          <div class="the-draw">
+            <div class="the-stand">
+              <div class="the-hang">
+                <div class="the-rope">
+                  <div class="the-man">
+                    <div class="head"></div>
+                    <div class="body"></div>
+                    <div class="hands"></div>
+                    <div class="legs"></div>
+                    <div class="bolbl"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="letters"></div>
+      </div>
+      <hr />
+      <div class="letters-guess"></div>
+    </div>
+    <audio id="success" src="sounds/success.mp3" preload="auto"></audio>
+    <audio id="fail" src="sounds/failed-295059.mp3" preload="auto"></audio>
+    <audio
+      id="game-over"
+      src="sounds/game-character-140506.mp3"
+      preload="auto"
+    ></audio>
+    <script src="js/main.js"></script>
+  </body>
+</html>
